@@ -1,2 +1,1 @@
-GwanYeong KIM
 Seoyeon KIM
